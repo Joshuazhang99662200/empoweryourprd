@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="532" viewBox="0 0 1000 532" role="img" aria-label="PRD workbench: source material, screen-based specification, interactive review, and validation"><style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif}.flow{animation:move 2s linear infinite}@keyframes move{to{stroke-dashoffset:-22}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#6c805d"/></marker></defs>
+<rect x="0" y="0" width="1000" height="532" rx="12" fill="#ffffff" stroke="none"/>
+<text x="20" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#697463">01 / INPUT</text>
+<text x="269" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#697463">02 / AGENT-DRIVEN SPECIFICATION</text>
+<text x="775" y="25" text-anchor="start" font-size="11" font-weight="650" fill="#697463">03 / DELIVERY</text>
+<text x="20" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Product material</text>
+<rect x="20" y="68" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Product context</text>
+<rect x="20" y="110" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Supplied requirements</text>
+<rect x="20" y="152" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Source notes / interviews</text>
+<rect x="20" y="194" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Existing screens &amp; flows</text>
+<text x="20" y="255" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Source constraints</text>
+<rect x="20" y="269" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Current behavior</text>
+<rect x="20" y="311" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="331" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Proposed behavior</text>
+<rect x="20" y="353" width="182" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="111.0" y="373" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Open decisions</text>
+<path d="M202 83.5H226V368.5H202" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M202 125.5H226" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M202 167.5H226" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M202 209.5H226" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M202 284.5H226" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M202 326.5H226" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M226 218H269" fill="none" stroke="#6c805d" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="269" y="38" width="462" height="365" rx="14" fill="#fcfbf6" stroke="#252b23"/>
+<text x="290" y="69" text-anchor="start" font-size="23" font-weight="650" fill="#252b23">PRD Workbench</text>
+<text x="710" y="69" text-anchor="end" font-size="12" font-weight="650" fill="#6c805d">SKILL · MIT</text>
+<rect x="287" y="83" width="426" height="101" rx="10" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="301" y="106" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Source-to-screen normalization</text>
+<circle cx="307" cy="127" r="2.8" fill="#6c805d"/>
+<text x="317" y="131" text-anchor="start" font-size="13" font-weight="400" fill="#252b23">Preserve source wording and reference IDs</text>
+<circle cx="307" cy="149" r="2.8" fill="#6c805d"/>
+<text x="317" y="153" text-anchor="start" font-size="13" font-weight="400" fill="#252b23">Group by screen, workflow step or user goal</text>
+<circle cx="307" cy="171" r="2.8" fill="#6c805d"/>
+<text x="317" y="175" text-anchor="start" font-size="13" font-weight="400" fill="#252b23">Separate observed facts, proposals and open questions</text>
+<text x="290" y="208" text-anchor="start" font-size="11" font-weight="650" fill="#697463">SCREEN-LEVEL SPECIFICATION</text>
+<rect x="287" y="219" width="210" height="50" rx="8" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="299" y="238" text-anchor="start" font-size="15" font-weight="650" fill="#252b23">PRD</text>
+<text x="299" y="256" text-anchor="start" font-size="11" font-weight="400" fill="#697463">Scenario · goal · path</text>
+<rect x="503" y="219" width="210" height="50" rx="8" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="515" y="238" text-anchor="start" font-size="15" font-weight="650" fill="#252b23">Spec</text>
+<text x="515" y="256" text-anchor="start" font-size="11" font-weight="400" fill="#697463">Trigger · response · constraints</text>
+<rect x="287" y="277" width="210" height="50" rx="8" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="299" y="296" text-anchor="start" font-size="15" font-weight="650" fill="#252b23">Changes</text>
+<text x="299" y="314" text-anchor="start" font-size="11" font-weight="400" fill="#697463">Current · proposed · rationale</text>
+<rect x="503" y="277" width="210" height="50" rx="8" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="515" y="296" text-anchor="start" font-size="15" font-weight="650" fill="#252b23">Acceptance</text>
+<text x="515" y="314" text-anchor="start" font-size="11" font-weight="400" fill="#697463">Steps · expected result</text>
+<rect x="287" y="342" width="426" height="44" rx="9" fill="#e5eadb" stroke="#6c805d"/>
+<text x="301" y="368" text-anchor="start" font-size="14" font-weight="400" fill="#252b23">Prototype targets · Screen links · Source references</text>
+<path d="M731 218H754" fill="none" stroke="#6c805d" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<text x="775" y="55" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Interactive review</text>
+<rect x="775" y="68" width="205" height="31" rx="15.5" fill="#e5eadb" stroke="#6c805d"/>
+<text x="877.5" y="88" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Prototype preview</text>
+<rect x="775" y="110" width="205" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="877.5" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">PRD / Spec</text>
+<rect x="775" y="152" width="205" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="877.5" y="172" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Changes / Acceptance</text>
+<rect x="775" y="194" width="205" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="877.5" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">State map</text>
+<rect x="775" y="236" width="205" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="877.5" y="256" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Screen-scoped handoff</text>
+<path d="M754 83.5H775M754 83.5V251.5H775" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M754 125.5H775" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M754 167.5H775" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<path d="M754 209.5H775" fill="none" stroke="#b8beb0" stroke-width="1.2"/>
+<rect x="775" y="302" width="205" height="101" rx="9" fill="#f1f1e9" stroke="#b8beb0"/>
+<text x="789" y="326" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Offline review package</text>
+<text x="789" y="347" text-anchor="start" font-size="12" font-weight="400" fill="#697463">Normalized JSON</text>
+<text x="789" y="365" text-anchor="start" font-size="12" font-weight="400" fill="#697463">Local preview only</text>
+<text x="789" y="383" text-anchor="start" font-size="12" font-weight="400" fill="#697463">No backend mutation</text>
+<path d="M500 403V423" fill="none" stroke="#6c805d" stroke-width="1.7" class="flow" stroke-dasharray="4 7" marker-end="url(#arrow)"/>
+<rect x="20" y="423" width="960" height="91" rx="12" fill="none" stroke="#6c805d" stroke-dasharray="6 5"/>
+<text x="39" y="446" text-anchor="start" font-size="11" font-weight="650" fill="#697463">04 / VALIDATION &amp; REVIEW</text>
+<text x="39" y="472" text-anchor="start" font-size="16" font-weight="650" fill="#252b23">Traceability and observable behavior</text>
+<text x="39" y="493" text-anchor="start" font-size="12" font-weight="400" fill="#697463">Open questions stay unresolved until an owner decides.</text>
+<rect x="535" y="454" width="98" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="584.0" y="474" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Source IDs</text>
+<rect x="642" y="454" width="98" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="691.0" y="474" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Screen IDs</text>
+<rect x="749" y="454" width="98" height="31" rx="15.5" fill="#fcfbf6" stroke="#b8beb0"/>
+<text x="798.0" y="474" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Target links</text>
+<rect x="856" y="454" width="98" height="31" rx="15.5" fill="#e5eadb" stroke="#6c805d"/>
+<text x="905.0" y="474" text-anchor="middle" font-size="13" font-weight="400" fill="#252b23">Acceptance</text>
+</svg>

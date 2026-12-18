@@ -1,10 +1,20 @@
 <p align="center">
-  <img src="assets/brand/prd-logo.png" alt="Empower Your PRD" width="180" height="180" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/brand-lockup-dark.svg" />
+    <img src="assets/brand/brand-lockup.svg" alt="Empower Your PRD" width="760" />
+  </picture>
 </p>
 
-# Empower Your PRD
+<p align="center">
+  <a href="https://github.com/Joshuazhang99662200/empoweryourprd/stargazers"><img src="https://img.shields.io/github/stars/Joshuazhang99662200/empoweryourprd?style=flat-square&color=6c805d" alt="GitHub stars" /></a>
+  <img src="https://img.shields.io/badge/Agent%20Skill-prd--workbench-6c805d?style=flat-square" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Output-Interactive%20Review%20Package-6c805d?style=flat-square" alt="Output" />
+  <img src="https://img.shields.io/badge/License-MIT-6c805d?style=flat-square" alt="MIT License" />
+</p>
 
-An open-source, domain-neutral workbench for turning raw product material into a reviewable web-app package. Each screen keeps the PRD, implementation spec, change record, and acceptance conditions together with a small interactive preview.
+**From raw product material to a reviewable web-app package.**
+
+An open-source, domain-neutral workbench. Each screen keeps the PRD, implementation spec, change record, and acceptance conditions together with a small interactive preview.
 
 ## What it produces
 
@@ -16,7 +26,18 @@ An open-source, domain-neutral workbench for turning raw product material into a
 
 The repository is intentionally generic. Replace the sample input with your own product material and keep source facts separate from proposals.
 
-## Install as a Skill
+## How it works
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/prd-workflow-dark.svg" />
+    <img src="assets/diagrams/prd-workflow.svg" alt="PRD workbench: product material, screen-level specification, interactive review and validation" width="1000" />
+  </picture>
+</p>
+
+## Getting started
+
+### Install as a Skill
 
 For Codex or another compatible agent environment, copy or clone this repository into the local skills directory.
 
@@ -26,7 +47,7 @@ git clone <your-fork-url> "$env:USERPROFILE\\.codex\\skills\\prd-workbench"
 
 The reusable instructions are in [`skills/prd-workbench/SKILL.md`](skills/prd-workbench/SKILL.md). The root [`SKILL.md`](SKILL.md) is included for tools that discover Skills from the repository root. [`agents/openai.yaml`](agents/openai.yaml) provides agent metadata.
 
-## Quick start
+### Quick start
 
 The project has no runtime dependency or network requirement.
 
