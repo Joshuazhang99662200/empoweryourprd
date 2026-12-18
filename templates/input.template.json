@@ -1,0 +1,45 @@
+{
+  "product": {
+    "name": "Your product name",
+    "summary": "One sentence explaining the product and the user outcome."
+  },
+  "sourceNotes": [
+    {
+      "id": "S-01",
+      "text": "A supplied observation, requirement, screenshot note, or interview statement.",
+      "source": "file, meeting, interview, or URL"
+    }
+  ],
+  "stateLinks": [
+    { "id": "L-01", "from": "SCR-01", "to": "SCR-02", "label": "Open the next screen", "target": "detail" }
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "title": "Screen title",
+      "goal": "The user outcome this screen supports.",
+      "scenario": "Who opens it, when, and what they are trying to do.",
+      "path": ["Open the screen", "Take an action", "Review the result"],
+      "currentBehavior": "What the supplied product or prototype currently does.",
+      "proposedBehavior": "What the proposed version should do.",
+      "openQuestions": ["A decision that still needs an owner."],
+      "spec": [
+        {
+          "trigger": "The user or system event.",
+          "systemResponse": "The observable response.",
+          "constraints": ["Validation, permission, persistence, or error boundary."]
+        }
+      ],
+      "acceptance": [
+        { "kind": "success", "steps": ["Action 1", "Action 2"], "expected": "Expected result." },
+        { "kind": "permission", "steps": ["Action 1"], "expected": "The restricted action is blocked and data stays unchanged." },
+        { "kind": "boundary", "steps": ["Action 1", "Action 2"], "expected": "The empty, cancel, retry, or limit behavior is observable." }
+      ],
+      "prototypeTargets": [
+        { "label": "Existing control", "selector": "[data-target=existing-control]", "proposedOnly": false },
+        { "label": "Planned control", "selector": "", "proposedOnly": true }
+      ],
+      "sources": ["S-01"]
+    }
+  ]
+}

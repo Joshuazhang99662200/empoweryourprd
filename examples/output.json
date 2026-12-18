@@ -4,6 +4,18 @@
     "name": "Project Desk",
     "summary": "A small web app for turning incoming work into a traceable plan."
   },
+  "sourceNotes": [
+    {
+      "id": "S-01",
+      "text": "People need one place to see what is waiting, what changed, and what to check before release.",
+      "source": "interview note"
+    },
+    {
+      "id": "S-02",
+      "text": "The current list opens a detail panel, but the reason for a change is hard to find.",
+      "source": "prototype review"
+    }
+  ],
   "screens": [
     {
       "id": "SCR-01",

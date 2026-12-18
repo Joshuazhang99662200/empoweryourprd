@@ -1,0 +1,75 @@
+{
+  "product": {
+    "name": "Team Planner",
+    "summary": "A small web app for planning work, reviewing a task, and tracking a release."
+  },
+  "sourceNotes": [
+    { "id": "S-01", "text": "People need a shared list of work with a clear next action.", "source": "team interview" },
+    { "id": "S-02", "text": "A task detail should explain why it is waiting and who owns the next step.", "source": "prototype review" },
+    { "id": "S-03", "text": "A release view should show the difference between planned and completed work.", "source": "planning note" }
+  ],
+  "stateLinks": [
+    { "id": "L-01", "from": "SCR-01", "to": "SCR-02", "label": "Review task detail", "target": "detail-panel" },
+    { "id": "L-02", "from": "SCR-02", "to": "SCR-03", "label": "Open release summary", "target": "progress-summary" },
+    { "id": "L-03", "from": "SCR-03", "to": "SCR-01", "label": "Return to work queue", "target": "stage-filter" }
+  ],
+  "screens": [
+    {
+      "id": "SCR-01", "title": "Work queue", "goal": "Help a coordinator find the next item to review.",
+      "scenario": "A coordinator starts a work session and needs to narrow a long list.",
+      "path": ["Open the queue", "Filter by stage", "Open an item", "Review the detail"],
+      "currentBehavior": "The queue lists work and opens a small detail panel.",
+      "proposedBehavior": "The queue keeps filters visible and shows reason, next action, and last change in the detail panel.",
+      "openQuestions": ["Should filters persist between sessions?"],
+      "spec": [
+        { "trigger": "Select a stage filter", "systemResponse": "Update the visible list and count.", "constraints": ["Keep search text.", "Do not change item data."] },
+        { "trigger": "Open an item", "systemResponse": "Show detail, source note, and next action.", "constraints": ["Keep the current filter.", "Show an empty state when the item was removed."] }
+      ],
+      "acceptance": [
+        { "kind": "success", "steps": ["Open queue", "Select In review"], "expected": "Only matching items remain and the count is updated." },
+        { "kind": "permission", "steps": ["Open a read-only item", "Try to edit"], "expected": "Edit is unavailable and the item is unchanged." },
+        { "kind": "boundary", "steps": ["Filter to no results", "Clear the filter"], "expected": "An empty state appears, then the original list returns." }
+      ],
+      "prototypeTargets": [{ "label": "Stage filter", "selector": "[data-target=stage-filter]", "proposedOnly": false }, { "label": "Detail panel", "selector": "[data-target=detail-panel]", "proposedOnly": false }],
+      "sources": ["S-01", "S-02"]
+    },
+    {
+      "id": "SCR-02", "title": "Task detail", "goal": "Help an owner understand a task and record the next action.",
+      "scenario": "An owner opens a task from the queue to resolve a question.",
+      "path": ["Open task", "Read context", "Choose next action", "Save the note"],
+      "currentBehavior": "The detail view shows a title and a free-form note.",
+      "proposedBehavior": "The detail view groups context, owner, next action, and a short note while keeping unsaved edits visible.",
+      "openQuestions": ["Can the next action be assigned to more than one person?"],
+      "spec": [
+        { "trigger": "Choose a next action", "systemResponse": "Show the action in the summary and enable save.", "constraints": ["Require an action before saving."] },
+        { "trigger": "Leave with unsaved text", "systemResponse": "Ask whether to keep editing or discard the draft.", "constraints": ["Cancel keeps the draft on screen."] }
+      ],
+      "acceptance": [
+        { "kind": "success", "steps": ["Open task", "Choose an action", "Save"], "expected": "The summary and activity record show the saved action." },
+        { "kind": "permission", "steps": ["Open a locked task", "Try to save"], "expected": "Save is blocked and the existing record remains unchanged." },
+        { "kind": "boundary", "steps": ["Type a note", "Close the page", "Cancel"], "expected": "The draft remains available and no partial record is created." }
+      ],
+      "prototypeTargets": [{ "label": "Next action control", "selector": "[data-target=next-action]", "proposedOnly": false }, { "label": "Activity record", "selector": "", "proposedOnly": true }],
+      "sources": ["S-02"]
+    },
+    {
+      "id": "SCR-03", "title": "Release summary", "goal": "Help a lead compare planned work with completed work before sharing an update.",
+      "scenario": "A lead prepares a weekly update and needs a concise, traceable summary.",
+      "path": ["Open release", "Compare planned and done", "Inspect a change", "Copy the summary"],
+      "currentBehavior": "The release page shows a progress number without the underlying items.",
+      "proposedBehavior": "The release page shows progress, changed items, open questions, and the source ids behind the summary.",
+      "openQuestions": ["Should the copied summary include internal notes?"],
+      "spec": [
+        { "trigger": "Open a release", "systemResponse": "Load progress and the item list for that release.", "constraints": ["Use the selected release only.", "Show stale data time."] },
+        { "trigger": "Copy the summary", "systemResponse": "Copy the release summary and source ids.", "constraints": ["Exclude temporary check marks.", "Keep the output plain text or JSON."] }
+      ],
+      "acceptance": [
+        { "kind": "success", "steps": ["Open release", "Inspect a changed item"], "expected": "The item shows current behavior, proposed behavior, and its source id." },
+        { "kind": "permission", "steps": ["Open a viewer account", "Try to edit progress"], "expected": "The page remains read-only and no request is written." },
+        { "kind": "boundary", "steps": ["Open an empty release"], "expected": "The page shows an empty state with a way back to the release list." }
+      ],
+      "prototypeTargets": [{ "label": "Progress summary", "selector": "[data-target=progress-summary]", "proposedOnly": false }, { "label": "Source list", "selector": "[data-target=source-list]", "proposedOnly": false }],
+      "sources": ["S-01", "S-03"]
+    }
+  ]
+}

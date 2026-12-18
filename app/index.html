@@ -10,12 +10,12 @@
   <div class="app" id="app">
     <header class="topbar">
       <div class="brand"><span class="brand-mark">E</span><strong id="product-name">Empower Your PRD</strong><span class="muted">review workbench</span></div>
-      <div class="top-actions"><span class="badge">draft</span><button class="button secondary" id="load-file">Load input</button><input id="file-input" type="file" accept="application/json" hidden></div>
+      <div class="top-actions"><span class="badge">draft</span><button class="button secondary" id="open-state-map">State map</button><button class="button secondary" id="load-file">Load input</button><input id="file-input" type="file" accept="application/json" hidden></div>
     </header>
     <main class="layout">
       <section class="prototype-pane" aria-label="Prototype preview">
         <div class="pane-head"><div><span class="eyebrow">SOURCE PREVIEW</span><h1 id="screen-title">Work queue</h1></div><button class="button secondary" id="open-plan">Product brief</button></div>
-        <div class="preview" id="preview"></div>
+        <div class="screen-nav" id="screen-nav" aria-label="Screens"></div><div class="preview" id="preview"></div>
       </section>
       <aside class="inspector" aria-label="Specification inspector">
         <div class="inspector-head"><div><span class="eyebrow" id="screen-id">SCR-01</span><h2 id="inspector-title">Work queue</h2></div><span class="badge warn" id="question-count">1 open question</span></div>
@@ -28,6 +28,7 @@
     </main>
   </div>
   <dialog id="plan-dialog"><button class="close" id="close-plan">×</button><span class="eyebrow">INPUT → OUTPUT</span><h2>Product brief</h2><p id="plan-text"></p><p class="muted">The app renders one normalized output package. Review marks stay local to this browser.</p></dialog>
+  <dialog id="state-dialog"><button class="close" id="close-state-map">×</button><span class="eyebrow">NAVIGATION</span><h2>State map</h2><p class="muted">Select a link to review the destination screen. Links only change the local review selection.</p><div id="state-links"></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>

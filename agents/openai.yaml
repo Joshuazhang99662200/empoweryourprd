@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Workbench"
+  short_description: "Turn raw product material into a reviewable PRD, Spec, change log, and acceptance package"
+  default_prompt: "Use $prd-workbench to turn my raw product material into a multi-page interactive PRD and implementation-spec review package."

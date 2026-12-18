@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "product": { "name": "", "summary": "" },
+  "sourceNotes": [{ "id": "S-01", "text": "", "source": "" }],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "title": "",
+      "prd": { "scenario": "", "goal": "", "path": [] },
+      "spec": [{ "trigger": "", "systemResponse": "", "constraints": [] }],
+      "changes": { "current": "", "proposed": "", "reason": "", "openQuestions": [] },
+      "acceptance": [{ "kind": "success", "steps": [], "expected": "" }],
+      "prototypeTargets": [{ "label": "", "selector": "", "proposedOnly": true }],
+      "sources": ["S-01"]
+    }
+  ],
+  "stateLinks": [{ "id": "L-01", "from": "SCR-01", "to": "SCR-02", "label": "", "target": "" }]
+}
