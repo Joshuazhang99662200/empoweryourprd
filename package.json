@@ -1,0 +1,11 @@
+{
+  "name": "empoweryprd",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A generic interactive PRD and implementation-spec workbench.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs"
+  }
+}

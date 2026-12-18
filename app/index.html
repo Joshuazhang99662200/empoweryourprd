@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empower Your PRD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">E</span><strong id="product-name">Empower Your PRD</strong><span class="muted">review workbench</span></div>
+      <div class="top-actions"><span class="badge">draft</span><button class="button secondary" id="load-file">Load input</button><input id="file-input" type="file" accept="application/json" hidden></div>
+    </header>
+    <main class="layout">
+      <section class="prototype-pane" aria-label="Prototype preview">
+        <div class="pane-head"><div><span class="eyebrow">SOURCE PREVIEW</span><h1 id="screen-title">Work queue</h1></div><button class="button secondary" id="open-plan">Product brief</button></div>
+        <div class="preview" id="preview"></div>
+      </section>
+      <aside class="inspector" aria-label="Specification inspector">
+        <div class="inspector-head"><div><span class="eyebrow" id="screen-id">SCR-01</span><h2 id="inspector-title">Work queue</h2></div><span class="badge warn" id="question-count">1 open question</span></div>
+        <nav class="tabs" role="tablist" aria-label="Specification views">
+          <button class="tab active" data-tab="prd">PRD</button><button class="tab" data-tab="spec">Spec</button><button class="tab" data-tab="changes">Changes</button><button class="tab" data-tab="acceptance">Acceptance</button>
+        </nav>
+        <div class="inspector-body" id="inspector-body"></div>
+        <footer class="inspector-foot"><button class="button primary" id="copy-screen">Copy screen handoff</button><span id="copy-status" class="muted"></span></footer>
+      </aside>
+    </main>
+  </div>
+  <dialog id="plan-dialog"><button class="close" id="close-plan">×</button><span class="eyebrow">INPUT → OUTPUT</span><h2>Product brief</h2><p id="plan-text"></p><p class="muted">The app renders one normalized output package. Review marks stay local to this browser.</p></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
