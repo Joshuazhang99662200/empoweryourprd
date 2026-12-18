@@ -1,4 +1,6 @@
-<img src="assets/logo.png" alt="" width="80" height="80">
+<p align="center">
+  <img src="assets/brand/prd-logo.png" alt="Empower Your PRD" width="180" height="180" />
+</p>
 
 # Empower Your PRD
 
