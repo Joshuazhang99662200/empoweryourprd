@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="" width="80" height="80">
+
 # Empower Your PRD
 
 An open-source, domain-neutral workbench for turning raw product material into a reviewable web-app package. Each screen keeps the PRD, implementation spec, change record, and acceptance conditions together with a small interactive preview.
