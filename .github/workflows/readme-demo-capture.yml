@@ -1,0 +1,26 @@
+name: Capture README demo
+on:
+  push:
+    branches: ['docs/readme-demo-capture']
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0 pillow==11.3.0
+      - run: |
+          if ! command -v google-chrome >/dev/null 2>&1; then
+            python -m playwright install --with-deps chromium
+          fi
+      - run: python scripts/capture-readme-demo.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: readme-demo
+          path: capture-output/
+          retention-days: 7
