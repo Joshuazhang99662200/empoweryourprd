@@ -35,6 +35,12 @@ The repository is intentionally generic. Replace the sample input with your own 
   </picture>
 </p>
 
+## Interactive demo
+
+[Download the standalone HTML demo](https://github.com/Joshuazhang99662200/empoweryourprd/raw/refs/heads/main/examples/demo.html) and open it in your browser. No server, installation, or network connection is needed.
+
+The bundled Team Planner example includes three screens. Switch between PRD, Spec, Changes, and Acceptance; open the State map to navigate between screens. Review marks are local and do not change a backend.
+
 ## Getting started
 
 ### Install as a Skill
