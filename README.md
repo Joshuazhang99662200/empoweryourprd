@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/License-MIT-6c805d?style=flat-square" alt="MIT License" />
 </p>
 
+<p align="center">
+  <a href="./README.zh-CN.md">简体中文</a> · <strong>English</strong>
+</p>
+
 **From raw product material to a reviewable web-app package.**
 
 An open-source, domain-neutral workbench. Each screen keeps the PRD, implementation spec, change record, and acceptance conditions together with a small interactive preview.
